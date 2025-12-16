@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma;
+}
+
+body {
+  margin: 0;
+  background: #343541;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 800px;
+  height: 95vh;
+  background: #444654;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  padding: 15px;
+  text-align: center;
+  background: #202123;
+  font-weight: bold;
+}
+
+#chat {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.user, .bot {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  max-width: 90%;
+}
+
+.user {
+  background: #2f80ed;
+  align-self: flex-end;
+}
+
+.bot {
+  background: #3e3f4b;
+  align-self: flex-start;
+}
+
+.input-area {
+  display: flex;
+  padding: 10px;
+  background: #202123;
+}
+
+textarea {
+  flex: 1;
+  resize: none;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  margin-left: 10px;
+  padding: 0 20px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.login-box {
+  position: fixed;
+  inset: 0;
+  background: #000c;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box input {
+  padding: 10px;
+  margin: 10px;
+}
+
+.login-box button {
+  padding: 10px 20px;
+}
